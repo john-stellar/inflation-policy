@@ -29,5 +29,5 @@ The Wayback Machine index lists **47 unique snapshot links** for `stellarcommuni
 - [Aug 14, 02:33:57](https://web.archive.org/web/20240814023357/https://stellarcommunity.fund/)
 - [Sep 11, 19:16:24](https://web.archive.org/web/20240911191624/https://stellarcommunity.fund/)
 - [Sep 12, 15:26:08](https://web.archive.org/web/20240912152608/https://stellarcommunity.fund/)
-- [Sep 14, 04:46:53](https://web.archive.org/web/20240914044653/https://stellarcommunity.fund/) - $100 domain _end_
-- [Sep 30, 20:16:12 (HTTP)](https://web.archive.org/web/20240930201612/http://stellarcommunity.fund/) - nil onward-
+- [Sep 14, 04:46:53](https://web.archive.org/web/20240914044653/https://stellarcommunity.fund/) - $100 domain end
+- [Sep 30, 20:16:12 (HTTP)](https://web.archive.org/web/20240930201612/http://stellarcommunity.fund/) - nil onward
