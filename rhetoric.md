@@ -1,1 +1,1 @@
-PRs/1 comse bofer post6 and setsu up N;qG gov
+PRs/1 comes before post6 and sets up N;qG gov
